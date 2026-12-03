@@ -14,8 +14,8 @@ releaseNotes: >-
 developer: NESZ
 website: https://nesz.cc
 dependencies: []
-repo: https://github.com/nandresst/nesz-notas
-support: https://github.com/nandresst/nesz-notas/issues
+repo: https://github.com/Nandresst/notas-nesz
+support: https://github.com/Nandresst/notas-nesz/issues
 port: 8473
 gallery: []
 path: ""
