@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: nesz-notas
+category: files
+name: Notas
+version: "1.1.0"
+tagline: Notas adhesivas personales, bonitas y simples
+description: >-
+  Tablero de notas tipo sticky notes con colores, notas fijadas,
+  búsqueda y guardado automático. Los datos se guardan en SQLite
+  dentro de tu Umbrel.
+releaseNotes: >-
+  Etiquetas (con subetiquetas tipo clientes/cjp), captura rápida con #etiqueta,
+  casillas de verificación, recordatorios, archivo y vista de lista.
+developer: NESZ
+website: https://nesz.cc
+dependencies: []
+repo: https://github.com/nandresst/nesz-notas
+support: https://github.com/nandresst/nesz-notas/issues
+port: 8473
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: NESZ
+submission: ""
+icon: https://raw.githubusercontent.com/Nandresst/notas-nesz/main/nesz-notas/icon.png
